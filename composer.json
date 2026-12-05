@@ -44,5 +44,10 @@
     "psr-4": {
       "MageOS\\LoginTwoFactorAuth\\": ""
     }
+  },
+  "config": {
+    "allow-plugins": {
+      "mage-os/composer-dependency-version-audit-plugin": false
+    }
   }
 }
