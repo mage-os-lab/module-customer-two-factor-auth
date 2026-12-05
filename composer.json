@@ -28,6 +28,12 @@
     "endroid/qr-code": "^5.0 || ^6.0",
     "paragonie/constant_time_encoding": "^2.0 || ^3.0"
   },
+  "repositories": [
+    {
+      "type": "composer",
+      "url": "https://repo.mage-os.org/"
+    }
+  ],
   "suggest": {
     "hyva-themes/magento2-default-theme": "Frontend templates target the Hyvä theme"
   },
@@ -37,6 +43,11 @@
     ],
     "psr-4": {
       "MageOS\\LoginTwoFactorAuth\\": ""
+    }
+  },
+  "config": {
+    "allow-plugins": {
+      "mage-os/composer-dependency-version-audit-plugin": false
     }
   }
 }
